@@ -1,6 +1,13 @@
 # my-skill
 
+[![release](https://img.shields.io/github/v/release/legaozhanshi/my-skill?label=bpm-expert&color=blue)](https://github.com/legaozhanshi/my-skill/releases/latest)
+[![python](https://img.shields.io/badge/python-3.8%2B-green.svg)](https://www.python.org/)
+[![license](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
+
 一组可以直接装进 AI 编程助手的**技能包**（skills）。
+
+> **只想马上用？** → [下载最新 release](https://github.com/legaozhanshi/my-skill/releases/latest)，
+> 解压后跑 `install.ps1`，三步搞定。
 
 每个技能 = 一份行为规范 + 一个**本地知识库**。装好之后，AI 在你所在领域的提问上不再凭记忆编 API，
 而是先查库、带出处、再回答。
@@ -23,7 +30,8 @@
 
 ### 方式一：下载现成安装包（不用 git）
 
-1. 进 [bpm-expert/dist/](bpm-expert/dist/)，下载 `bpm-expert-v1.1.0-20261205.zip`（10.9 MB）
+1. 打开 **[Releases → latest](https://github.com/legaozhanshi/my-skill/releases/latest)**，
+   点 `bpm-expert-v1.1.0-20261205.zip`（10.9 MB）下载（仓库里 [bpm-expert/dist/](bpm-expert/dist/) 也有同一份）
 2. 解压到任意目录，例如 `D:\tools\bpm-expert`
 3. 在这个目录里执行：
 
