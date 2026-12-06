@@ -1,0 +1,35 @@
+# ---- bpm-expert: local-only artifacts -------------------------------------
+# Raw crawled HTML (43 MB, 1203 files). Rebuildable in ~9 min:
+#   python scripts/crawl.py --all
+bpm-expert/raw/
+
+# Per-machine python path recorded by install.ps1
+bpm-expert/runtime/
+
+# Scrape / eval logs (evidence chain, but not for publishing)
+bpm-expert/_out/
+
+# Generated per-tool wrappers (contain absolute paths of the build machine)
+bpm-expert/out/
+
+# Old package builds
+bpm-expert/dist/*.zip
+!bpm-expert/dist/bpm-expert-v1.1.0-20261205.zip
+
+# ---- python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- editors / OS ---------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- misc -----------------------------------------------------------------
+*.bak-*
+~$*
+*.log

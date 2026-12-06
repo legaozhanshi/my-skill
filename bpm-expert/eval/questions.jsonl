@@ -1,0 +1,20 @@
+{"id":"e01","cat":"事件-校验","q":"TASK_BEFORE_COMPLETE 返回false阻断任务完成 并给出自定义提示信息","expect":["task_before_complete"]}
+{"id":"e02","cat":"事件-异常","q":"抛出 BPMNError 让父流程 CallActivity 边界错误事件捕获","expect":["exception","activity_before_leave","callactivity"]}
+{"id":"e03","cat":"事件-表单","q":"PROCESS_FORM_BEFORE_LOAD 与 FORM_BEFORE_LOAD 的区别 什么时候用哪个","expect":["form_before_load"]}
+{"id":"e04","cat":"BO","q":"Sdk.getBOAPI 按 bindId 查询子表记录 orderBy 排序 list","expect":["api"]}
+{"id":"e05","cat":"公式","q":"@sequenceMonth 生成 YYYYMM 加 4 位流水号 跨月不清零","expect":["at","sequenceMonth"]}
+{"id":"e06","cat":"Job","q":"定时器 Job 开发 继承 JobListener 配置 cron 表达式 取应用属性","expect":["job"]}
+{"id":"e07","cat":"会签","q":"平行会签 多实例节点 参与者 ACTIVITY_ADHOC_BRANCH 动态加签","expect":["adhoc_branch"]}
+{"id":"e08","cat":"子流程","q":"CallActivity 子流程 传参 变量 父流程 获取","expect":["callactivity"]}
+{"id":"e09","cat":"通知","q":"事件里发送邮件 Sdk.getNotificationAPI sendEMailAsync 参数","expect":["notif","mail"]}
+{"id":"e10","cat":"表单","q":"表单字段 读写隐藏权限 规则 动态控制","expect":["form"]}
+{"id":"e11","cat":"事件-实例","q":"PROCESS_BEFORE_CANCEL 与 PROCESS_BEFORE_TERMINATE 与 PROCESS_BEFORE_DELETE 区别","expect":["process_before"]}
+{"id":"e12","cat":"事件-实例","q":"流程复活 PROCESS_BEFORE_REACTIVATE 恢复已完结流程","expect":["reactivate"]}
+{"id":"e13","cat":"MVC","q":"自定义 Cmd 控制器 MVC 框架 挂载到应用 访问路径","expect":["mvc"]}
+{"id":"e14","cat":"DW","q":"数据窗口 保存前校验 FORM_GRID_FILTER 与 表单事件 替代关系","expect":["grid_filter","dw"]}
+{"id":"e15","cat":"流程实例","q":"获取当前任务节点 activityDefId 和参与者 账户","expect":["context","task"]}
+{"id":"e16","cat":"人工任务","q":"加签 转办 传阅 委派 代理 的 API 和 区别","expect":["task","performer"]}
+{"id":"e17","cat":"SLA","q":"SLA 服务质量监控 超时 提醒 配置","expect":["sla"]}
+{"id":"e18","cat":"应用","q":"manifest.xml 应用属性 读取 Sdk.getAppAPI getProperty","expect":["app"]}
+{"id":"e19","cat":"BPMN","q":"BPMN2 网关 排他 并行 包容 事件网关 区别 用法","expect":["gateway"]}
+{"id":"e20","cat":"BPMN","q":"BPMN2 边界事件 定时 错误 信号 中断 非中断","expect":["event"]}

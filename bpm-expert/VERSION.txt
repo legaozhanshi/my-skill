@@ -1,0 +1,34 @@
+AWS6 BPM Expert
+================
+version     : 1.1.0
+built       : 2026-12-05 22:11:37
+built by    : hmbiubiubiu@HMBIUBIUBIU
+
+corpus
+------
+books       : 31
+pages       : 1033
+chunks      : 1954
+raw html    : 1203
+javadoc     : 92 classes / 1578 methods
+doc updated : 2024-10-16
+
+quality
+-------
+eval (20 q) : N=20  recall@3=90.0%  recall@6=100.0%  MRR=0.745
+
+contents
+--------
+install.ps1          installer (run this)
+q.cmd                command line entry
+SKILL.md             skill template (rendered by installer)
+README.md            how it was built
+INSTALL.md           install & usage guide
+scripts/             ask.py crawl.py build_corpus.py javadoc.py synonyms.json
+corpus/              pages.jsonl chunks.jsonl javadoc.jsonl
+index/bm25.json      inverted index
+eval/                questions.jsonl eval_retrieval.py
+raw/                 original html (needed only to rebuild)
+manifest.jsonl       crawl manifest with sha1
+
+note: runtime/ is intentionally NOT packaged (it holds the builder machine python path).
